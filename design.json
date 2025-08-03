@@ -1,0 +1,141 @@
+{
+    "designSystem": {
+      "name": "RepsUp",
+      "version": "1.1.0",
+      "description": "Design tokens for the RepsUp gym tracking PWA, with a minimalist dark theme.",
+  
+      "colors": {
+        "brand": {
+          "primary": {
+            "500": "#42C04D"
+          },
+          "brandVars": {
+            "primary": "var(--color-primary, #42C04D)",
+            "primaryHover": "var(--color-primary-hover, #3CAE46)",
+            "primaryLight": "var(--color-primary-light, #EAF7EB)",
+            "primaryDark": "var(--color-primary-dark, #33993D)"
+          }
+        },
+        "background": {
+          "primary": { "value": "#121212", "cssVar": "var(--color-bg-primary)" },
+          "secondary": { "value": "#202020", "cssVar": "var(--color-bg-secondary)" },
+          "tertiary": { "value": "#3A3A3F", "cssVar": "var(--color-bg-tertiary)" }
+        },
+        "text": {
+          "primary": { "value": "#FFFFFF", "cssVar": "var(--color-text-primary)" },
+          "secondary": { "value": "#A0A0A0", "cssVar": "var(--color-text-secondary)" },
+          "tertiary": { "value": "#55555A", "cssVar": "var(--color-text-tertiary)" }
+        },
+        "border": {
+          "primary": { "value": "#55555A", "cssVar": "var(--color-border-primary)" },
+          "secondary": { "value": "#3A3A3F", "cssVar": "var(--color-border-secondary)" }
+        },
+        "status": {
+          "success": { "value": "#4CAF50" },
+          "warning": { "value": "#FFC107" },
+          "error": { "value": "#F44336" }
+        }
+      },
+  
+      "typography": {
+        "fontFamily": {
+          "base": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        },
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "semiBold": 600,
+          "bold": 700
+        },
+        "fontSize": {
+          "small": "0.875rem",
+          "medium": "1rem",
+          "large": "1.25rem",
+          "h1": "2.5rem",
+          "h2": "1.5rem",
+          "h3": "1.25rem"
+        },
+        "lineHeight": {
+          "base": 1.5,
+          "tight": 1.2
+        }
+      },
+  
+      "spacing": {
+        "scale": {
+          "xxs": "0.25rem",
+          "xs": "0.5rem",
+          "s": "0.75rem",
+          "m": "1rem",
+          "l": "1.25rem",
+          "xl": "2rem",
+          "xxl": "3rem"
+        },
+        "layout": {
+          "containerPadding": "1rem",
+          "cardPadding": "1rem",
+          "sectionGap": "1rem",
+          "smallGap": "0.5rem"
+        }
+      },
+  
+      "shadows": {
+        "soft": "0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 1px 2px 0 rgba(0, 0, 0, 0.15)",
+        "medium": "0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.15)",
+        "large": "0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.15)",
+        "panel": "0 2px 8px 0 rgba(0, 0, 0, 0.25)",
+        "cardShadow": "none"
+      },
+  
+      "components": {
+        "button": {
+          "primary": {
+            "background": "var(--color-primary)",
+            "color": "#121212",
+            "fontWeight": "var(--font-weight-medium)",
+            "padding": "var(--spacing-s) var(--spacing-l)",
+            "borderRadius": "8px"
+          },
+          "secondary": {
+            "background": "transparent",
+            "color": "var(--color-primary)",
+            "border": "1px solid var(--color-primary)",
+            "padding": "var(--spacing-s) var(--spacing-l)",
+            "borderRadius": "8px"
+          },
+          "ghost": {
+            "background": "transparent",
+            "color": "var(--color-text-secondary)"
+          }
+        },
+        "card": {
+          "background": "var(--color-bg-secondary)",
+          "border": "none",
+          "borderRadius": "12px",
+          "padding": "var(--spacing-m)",
+          "boxShadow": "none"
+        },
+        "input": {
+          "background": "var(--color-bg-primary)",
+          "border": "1px solid var(--color-border-primary)",
+          "color": "var(--color-text-primary)",
+          "focus": {
+            "boxShadow": "0 0 0 2px var(--color-primary)"
+          }
+        }
+      },
+  
+      "layouts": {
+        "columns": {
+          "leftSidebar": "20-25%",
+          "mainCanvas": "50-60%",
+          "rightSidebar": "20-25%"
+        },
+        "backgrounds": {
+          "leftSidebar": "background-secondary",
+          "mainCanvas": "background-primary",
+          "rightSidebar": "background-secondary"
+        }
+      }
+    }
+  }
